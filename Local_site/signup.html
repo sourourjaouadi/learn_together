@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sign Up</title>
+</head>
+<a href="home.html"></a>
+    <a href="home.html">
+    <img src = "_images/logo.png" width = "55">
+     </a>
+<body>
+  <h1>Create Your Account</h1>
+
+  <form action="#" method="post">
+    <label>First Name:</label><br>
+    <input type="text" name="firstname" placeholder="Enter your first name"
+           pattern="[A-Za-z]{3,}" required
+           title="First name must have at least 3 letters"><br><br>
+
+    <label>Last Name:</label><br>
+    <input type="text" name="lastname" placeholder="Enter your last name"
+           pattern="[A-Za-z]{3,}" required
+           title="Last name must have at least 3 letters"><br><br>
+
+    <label>Date of Birth:</label><br>
+    <input type="date" name="dob" required><br><br>
+
+    <label>Phone Number:</label><br>
+    <input type="tel" name="phone" placeholder="Enter your phone number"
+           pattern="[0-9]{8,}" required
+           title="Phone number must be at least 8 digits"><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" name="email" placeholder="Enter your email"
+           pattern="[a-z0-9._%+-]+@supcom\.tn" required
+           title="Email must end with @supcom.tn"><br><br>
+
+    <label>Password:</label><br>
+    <input type="password" name="password" placeholder="Enter your password"
+           pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&]).{8,}" required
+           title="Password must be at least 8 characters and include uppercase, lowercase, number, and symbol"><br><br>
+
+    <label>Confirm Password:</label><br>
+    <input type="password" name="confirm_password" placeholder="Confirm your password" required><br><br>
+
+    <label>Register as:</label><br>
+    <input type="radio" name="role" value="Teacher" required> Teacher
+    <input type="radio" name="role" value="Student" required> Student<br><br>
+
+    <button type="submit">Sign Up</button>
+  </form>
+</body>
+</html>
